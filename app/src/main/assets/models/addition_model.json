@@ -1,0 +1,17 @@
+{
+  "model_id": "addition_model",
+  "model_name": "Addition Neural Network",
+  "version": "1.0.0",
+  "framework": "PyTorch 2.2.2",
+  "format": "ONNX",
+  "architecture": "Linear Regression (nn.Linear(2, 1))",
+  "operation": "addition",
+  "input_count": 2,
+  "output_count": 1,
+  "trained_epochs": 100,
+  "training_samples": 10000,
+  "test_mae": 0.0001,
+  "created_at": "2025-01-01T00:00:00Z",
+  "model_file": "addition_model.onnx",
+  "sha256": "ef22d6ca36f7187d9bfe8b50d1b306d67ce692bb6aa61b14a815320955a3790a"
+}
